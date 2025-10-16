@@ -1,0 +1,32 @@
+.about-page {
+  scroll-behavior: smooth;
+}
+
+.brand {
+  font-family: 'Italianno', cursive;
+  color: rgb(0, 0, 0);
+}
+
+.font-aboreto {
+  font-family: 'Aboreto', cursive;
+}
+
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-
+
+\[popIn_0\.7s_ease-out_forwards\]
+
+ {
+  animation: popIn 0.7s ease-out forwards;
+}

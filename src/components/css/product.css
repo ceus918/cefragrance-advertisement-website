@@ -1,0 +1,28 @@
+.brand {
+  font-family: 'Italianno', cursive;
+  color: rgb(0, 0, 0);
+}
+.product-card {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.product-grid {
+  gap: 0px;
+  justify-items: center;
+  max-width: 400px;
+  margin: 0 auto;
+}

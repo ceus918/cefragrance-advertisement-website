@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.App {
+  font-family: 'Aboreto', sans-serif;
+  background-color: #ffffff;
+  color: black;
+  text-align: center;
+}
+
+/* Brand Styling */
+.brand {
+  font-family: 'Italianno', cursive;
+  color: rgb(0, 0, 0);
+}
+
+/* Perfume Image */
+
+
+/* Tagline */
+.tagline {
+  text-transform: uppercase;
+  color: black;
+  font-size: 10px;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .brand {
+    font-size: 28px;
+  }
+
+  .nav-menu ul {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .tagline {
+    font-size: 10px;
+    padding: 0 20px;
+  }
+
+  .perfume-image {
+    width: 90%;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand {
+    font-size: 22px;
+  }
+
+  .nav-menu ul {
+    gap: 10px;
+  }
+
+  .nav-menu li {
+    font-size: 10px;
+  }
+
+  .tagline {
+    font-size: 10px;
+  }
+
+  .perfume-image {
+    width: 100%;
+    max-width: 400px;
+  }
+}

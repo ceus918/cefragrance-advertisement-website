@@ -15,37 +15,35 @@ function Home() {
       />
 
       {/* Navigation */}
-       <header className="flex items-center justify-between bg-white px-6 sm:px-10 py-4">
-        <div className="flex items-center gap-[230px] sm:gap-[300px] w-full">
-          <div className="brand text-3xl sm:text-5xl text-black">C.E. Fragrance</div>
-          <nav className="nav-menu">
-            <ul className="flex gap-4 sm:gap-24 list-none m-0 p-0">
-              <li>
-                <Link to="/" className="uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition">HOME</Link>
-              </li>
-              <li>
-                <Link to="/product" className="uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition">PRODUCTS</Link>
-              </li>
-              <li>
-                <Link to="/about" className="uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition">ABOUT US</Link>
-              </li>
-              <li>
-                <Link to="/contact" className="uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition">CONTACT US</Link>
-              </li>
-            </ul>
-          </nav>
-        </div>
-      </header>
+       <header className="flex items-center justify-between bg-white px-4 sm:px-10 py-4">
+  <div className="flex flex-row flex-nowrap items-center w-full gap-6 sm:gap-[230px] md:gap-[300px] ">
+    <div className="brand flex-shrink text-2xl sm:text-5xl text-black whitespace-nowrap">
+      C.E. Fragrance
+    </div>
+    <nav className="nav-menu flex-shrink">
+      <ul className="flex gap-2 sm:gap-10 md:gap-24 list-none m-0 p-0 whitespace-nowrap">
+        <li><Link to="/" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">HOME</Link></li>
+        <li><Link to="/product" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">PRODUCTS</Link></li>
+        <li><Link to="/about" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">ABOUT US</Link></li>
+        <li><Link to="/contact" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">CONTACT US</Link></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 
 
       {/* Main Content */}
-      <main className="sm:py-16">
+      <main className="sm:py-1">
         <div className="flex flex-col items-center gap-10 sm:gap-20">
           <img
-            src={Logo}
-            alt="C.E. Fragrance Bottle"
-            className="perfume-image w-[2000px]"
-          />
+  src={Logo}
+  alt="C.E. Fragrance Bottle"
+  className="w-full h-auto"
+  style={{ objectFit: 'cover' }}
+/>
+
+
           <p className="tagline text-[10px] sm:text-[10px] md:text-[10px] lg:text-[14px] max-w-[450px] leading-relaxed uppercase text-black text-center">
   IN A WORLD OF FLEETING IMPRESSIONS, OUR FRAGRANCE BECOMES THEIR LASTING SIGNATURE BOLD, REFINED,
   <br />

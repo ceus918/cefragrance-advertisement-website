@@ -12,45 +12,17 @@ function Product() {
       
 
       {/* Header */}
-      <header className="product-header flex items-center justify-between bg-white px-6 sm:px-10 py-4">
-        <div className="product-header-container flex items-center gap-[230px] sm:gap-[300px] w-full">
-          <div className="brand text-3xl sm:text-5xl text-black">
+      <header className="flex items-center justify-between bg-white px-4 sm:px-10 py-4">
+        <div className="flex flex-row flex-nowrap items-center w-full gap-6 sm:gap-[230px] md:gap-[300px] ">
+          <div className="brand flex-shrink text-2xl sm:text-5xl text-black whitespace-nowrap">
             C.E. Fragrance
           </div>
-          <nav className="product-nav-menu">
-            <ul className="product-nav-list flex gap-4 sm:gap-24 list-none m-0 p-0">
-              <li>
-                <Link
-                  to="/"
-                  className="product-nav-link uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition"
-                >
-                  HOME
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/product"
-                  className="product-nav-link uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition"
-                >
-                  PRODUCTS
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/about"
-                  className="product-nav-link uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition"
-                >
-                  ABOUT US
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/contact"
-                  className="product-nav-link uppercase font-medium text-sm sm:text-base text-black hover:text-gray-600 transition"
-                >
-                  CONTACT US
-                </Link>
-              </li>
+          <nav className="nav-menu flex-shrink">
+            <ul className="flex gap-2 sm:gap-10 md:gap-24 list-none m-0 p-0 whitespace-nowrap">
+              <li><Link to="/" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">HOME</Link></li>
+              <li><Link to="/product" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">PRODUCTS</Link></li>
+              <li><Link to="/about" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">ABOUT US</Link></li>
+              <li><Link to="/contact" className="uppercase font-medium text-xs sm:text-base text-black hover:text-gray-600 transition">CONTACT US</Link></li>
             </ul>
           </nav>
         </div>

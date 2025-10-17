@@ -1,0 +1,25 @@
+/* Default */
+.contact-form {
+  margin-top: 0;
+  width: 100%;
+}
+
+/* Wrapper default */
+.form-wrapper {
+  margin-top: 0;
+  width: 100%;
+}
+
+/* ✅ Tablet and smaller: add spacing between left and right columns */
+@media (max-width: 1024px) {
+  .form-wrapper {
+    margin-top: 40px;
+  }
+}
+
+/* ✅ Mobile (below 640px): more top spacing */
+@media (max-width: 640px) {
+  .form-wrapper {
+    margin-top: 6000px!important;
+  }
+}

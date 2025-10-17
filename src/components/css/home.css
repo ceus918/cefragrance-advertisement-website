@@ -2,70 +2,113 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Base desktop styles (unchanged) */
 .App {
-  font-family: 'Aboreto', sans-serif;
-  background-color: #ffffff;
+  font-family: 'Aboreto', 'Italianno', cursive;
+  background-color: white;
+}
+
+.nav-menu ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-menu a {
+  text-decoration: none;
   color: black;
-  text-align: center;
+  transition: color 0.3s ease;
 }
 
-/* Brand Styling */
-.brand {
-  font-family: 'Italianno', cursive;
-  color: rgb(0, 0, 0);
+.nav-menu a:hover {
+  color: gray;
 }
 
-/* Perfume Image */
-
-
-/* Tagline */
 .tagline {
-  text-transform: uppercase;
-  color: black;
-  font-size: 10px;
+  text-align: center;
+  line-height: 1.5;
 }
 
-/* Responsive Tweaks */
+/* ---------- RESPONSIVE ADJUSTMENTS ---------- */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  header .brand {
+    font-size: 2rem;
+  }
+
+  .nav-menu ul {
+    gap: 2rem;
+  }
+   .nav-menu a {
+     font-size: 10px;
+  }
+
+  img {
+    width: 100%;
+  }
+}
+
+/* Mobile view */
 @media (max-width: 768px) {
-  .brand {
-    font-size: 28px;
+  header {
+    flex-direction: row; /* keep brand + nav side-by-side */
+    align-items: center;
+    justify-content: space-between;
+    gap: 0; /* remove gap */
+    flex-wrap: nowrap; /* prevent wrapping */
+  }
+
+  header .brand {
+    font-size: 1.8rem;
+    text-align: left;
   }
 
   .nav-menu ul {
     flex-direction: row;
-    gap: 15px;
+    gap: 0.5rem; /* smaller spacing between nav items */
+    text-align: center;
+  }
+
+  .nav-menu a {
+     font-size: 9px;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  img {
+    width: 100%;
   }
 
   .tagline {
-    font-size: 10px;
-    padding: 0 20px;
-  }
-
-  .perfume-image {
-    width: 90%;
-    max-width: 500px;
+    font-size: 9px;
+    padding: 0 10px;
   }
 }
 
-@media (max-width: 480px) {
-  .brand {
-    font-size: 22px;
+/* Extra small phones */
+@media (min-width: 320px) and (max-width: 480px) {
+  header .brand {
+    font-size: 1.5rem;
+     
   }
 
   .nav-menu ul {
-    gap: 10px;
+    gap: 0.5rem;
   }
-
-  .nav-menu li {
-    font-size: 10px;
+  .nav-menu a{
+    font-size: 8px;
+    
+  }
+  img {
+    width: 100%;
   }
 
   .tagline {
-    font-size: 10px;
-  }
-
-  .perfume-image {
-    width: 100%;
-    max-width: 400px;
+    font-size: 8px;
   }
 }
+
+

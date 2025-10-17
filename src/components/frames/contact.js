@@ -113,7 +113,7 @@ function Contact() {
             {statusMessage && (
               <p className="text-sm mt-4 text-green-600 font-medium">{statusMessage}</p>
             )}
-            <div className="mt-16 text-xs text-gray-500 w-[560px] leading-relaxed text-left opacity-80 w-full sm:w-auto" >
+            <div className="mt-16 text-xs text-gray-500 w-[560px] leading-relaxed text-left opacity-80 ">
               Fields marked with an asterisk are compulsory. <br />
               C.E. Fragrance is the data controller responsible for processing your information. The details you provide are necessary to handle your request and respond to your inquiries. For more information about how we process your personal data and to understand your rights, please consult our Privacy Policy or contact us directly via our Customer Care form.
             </div>
